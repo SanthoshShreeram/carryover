@@ -1,0 +1,21 @@
+{
+  "name": "carryover",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test checkup/ pilot/ round2/",
+    "pilot": "node pilot/run.js",
+    "report": "node pilot/report.js",
+    "round2": "node round2/run.js",
+    "round2:report": "node round2/report.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "description": "Do an AI coding agent's memories help it or mislead it? Experiments, and a memory check-up.",
+  "license": "MIT",
+  "bin": {
+    "carryover": "bin/carryover.js"
+  }
+}
